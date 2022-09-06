@@ -3,3 +3,7 @@
 * 80-20 Rule
 * KPIS
 * Continuous Improvement 
+* Performance Management 
+* S/W Development Process
+* Theory of Constrain 
+* Six Sigma 
